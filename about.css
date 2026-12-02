@@ -1,0 +1,70 @@
+
+body {
+    background-image: url("./assets/IMG_0160.WEBP");
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: fit;
+     }
+
+
+ .afu36d {
+     
+     text-align: center;
+     padding: 10px;
+     animation: zoom 0.7s forwards;
+     }
+
+.afu36d a {
+      display: inline-block;
+      font-weight: bold;
+      color: #fdff75;
+      margin: auto;
+      padding: 10px;
+      text-decoration: none;
+      display-gap: 15px;
+      animation: zoom 0.09s forwards;
+      }
+
+.head {
+   color: white;
+   font-size: 25px;
+   font-weight: bold;
+    }
+
+.title {
+     color: white;
+     font-size: 20px;
+   font-weight: bold;
+      }
+
+.box1 {
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+     }
+
+ .mission {
+    font-size: 20px;
+   font-weight: bold;
+    }
+
+ .facility {
+      font-size: 20px;
+   font-weight: bold;
+     }
+
+ .choose {
+      font-size: 20px;
+   font-weight: bold;
+     }
+
+  .promise {
+      font-size: 20px;
+   font-weight: bold;
+     }
+
+   
