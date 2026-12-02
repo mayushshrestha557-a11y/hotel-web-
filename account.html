@@ -1,47 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  body {
-    background-image: url("assets/IMG_0148.JPG");
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: scroll;
+  <title>Account</title>
 
-    min-height: 100vh;
-    margin: 0;
-      }
-      
+  <link rel="stylesheet" href="account.css">
 
-.profile {
-       display: flex;
-       width: 100px;
-       height: 100px;
-       background-color: transparent;
-       backdrop-filter: blur(10px);
-       justify-content: center;
-       align-items: center;
-       border: 2px solid white;
-       border-radius: 50%;
-       margin: auto;
-       margin-top: 70px;
-         }
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
 
-.profile i {
-      color: white;
-      font-size: 50px;
-        }
+<body>
+  
+  <div class="profile">
+  <i class="fa-solid fa-user"></i>
+  </div>
+  <div class="account">Account</div>
 
- .account {
-   font-size: 25px;
-   font-weight: bold;
-   color: white;
-   text-align: center;
-   margin: auto;
-   padding: 0;
-   }
+  <div class="input">
+  <label>Email Address</label><br>
+  <input type="email" placeholder="Email">
+<br>
+  <label>Password</label><br>
+  <input type="password" placeholder="Password">
+   </div>
 
-
-  .input {
-     dispay: flex;
-     color: white;
-     
-       }
+ <button>Log in</button>
+ <br>
+ <a href="#">Create an account</a>
+</body>
+</html>
