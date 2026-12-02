@@ -1,0 +1,201 @@
+body {
+   width: 100%;
+   min-height: 100vh;
+   background-image: url("IMG_0154.JPG");
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-positon: center;
+    }
+
+input {
+     background-color: white;
+     color: white;
+     font-weight: bold;
+     font-size: 20px;
+     border: 1px solid white;
+     border-radius: 20px;
+     width: 90%;
+     height: 30px;
+     text-align: center;
+     margin-bottom: 20px;
+     overflow: hidden;
+     background: transparent;
+     backdrop-filter: blur(5px);
+     box-sizing: border-box;
+     animation: zoom 0.3s forwards;
+     
+     }
+
+input::placeholder {
+    color: white;
+    opacity: 0.9;
+     }
+
+input:focus {
+     font-size: 20px;
+     outline: 5px solid #b8c7e0;
+     background-color: #d1ae79;
+     
+     background: transparent;
+     backdrop-filter: blur(70px);
+       }
+
+ .afu36d {
+     
+     text-align: center;
+     padding: 10px;
+     animation: zoom 0.7s forwards;
+     }
+
+.afu36d a {
+      display: inline-block;
+      font-weight: bold;
+      color: #fdff75;
+      margin: auto;
+      padding: 10px;
+      text-decoration: none;
+      display-gap: 15px;
+      animation: zoom 0.09s forwards;
+      }
+
+table {
+    border-radius: 20px;
+    border: 2px solid white;
+    border-spacing: 0;
+    text-align: left;
+    background: transparent;
+    backdrop-filter: blur(5px);
+    margin: auto;
+    animation: zoom 1.3s forwards;
+   }
+
+
+@keyframes zoom {
+     0% {
+      transform: scale(0);
+       }
+     
+     100% {
+       transform: scale(1);
+         }
+      }
+
+th, td {
+    width: 150px;
+    font-weight: bold;
+    padding: 0;
+    color: white;
+    text-align: center;
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+    
+    }
+
+th:last-child, td:last-child {
+   border-right: none; 
+       }
+
+tr:last-child {
+    border-bottom: none;
+     }
+
+
+th  {
+   color: #fdff75;
+   cursor: pointer;
+    }
+
+tr:hover {
+    background-color: #b58a4e;
+        }
+
+th:hover {
+    background-color: brown;
+    color: yellow;
+    }
+
+
+
+ button { 
+     display: block;
+     background-color: blue;
+     color: white;
+     font-weight: bold;
+     font-size: 15px;
+     width: 50%;
+     height: 30px;
+     margin-bottom: 10px;
+     margin-top: 5px;
+     border: 2px solid green;
+     border-radius: 20px;
+     cursor: pointer;
+     margin: auto;
+     animation: zoom 1.5s forwards;
+      }
+
+ button:active {
+     background-color: green;
+     transform: scale(0.95);
+      }
+    
+ .e8s12h {
+       color: white;
+       width: 30%;
+       min-height: 20px;
+       padding: 0;
+       margin: auto;
+       border: 1px solid white;
+       background-color: #d1ae79;
+       opacity: 1;
+       tex-align:center;
+       animation: zoom 1s forwards;
+        }
+
+ .e8s12h::after {
+       content: "👇🏻";
+       color:red;
+         }
+
+ ul {
+   display: flex-row;
+   width: 200px;
+   margin:auto;
+   padding: 0;
+   color: white;
+   list-style: none;
+   background: transparent;
+   backdrop-filter: blur(5px);
+   border: 1px solid white;
+   border-radius: 20px;
+   text-align: center;
+   justify-conten: center;
+   animation: zoom 1.90s forwards;
+  }
+
+ul::li {
+     border-bottom: 1px solid black;
+     }
+
+li::before {
+     content: "👉🏻";
+      color: green;
+     margin: 5px;
+       }
+
+  .dhsnz68n {
+       
+       margin-top: auto;
+       text-align: center;
+         }
+
+   .dhsnz68n a {
+          display: inline-block;
+          color: white;
+          text-decoration: none;
+           }
+
+  footer {
+     text-align: center;
+     color:white;
+     animation: zoom 2s forwards;
+      }
