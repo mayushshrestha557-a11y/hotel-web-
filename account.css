@@ -1,12 +1,31 @@
 
   body {
-    background-image: url("./assets/IMG_0148.JPG");
+    background-image: url("IMG_0148.JPG");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     background-attachment: scroll;
+
     min-height: 100vh;
     margin: 0;
+      }
+
+ .afu36d {
+     
+     text-align: center;
+     padding: 10px;
+     animation: zoom 0.7s forwards;
+     }
+
+.afu36d a {
+      display: inline-block;
+      font-weight: bold;
+      color: #fdff75;
+      margin: auto;
+      padding: 10px;
+      text-decoration: none;
+      display-gap: 15px;
+      animation: zoom 0.09s forwards;
       }
       
 
